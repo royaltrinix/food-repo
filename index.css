@@ -1,0 +1,244 @@
+body {
+    width: 600px;
+    margin: 0 auto;
+    font-family: "Smythe", system-ui;
+}
+
+.header {
+    position: relative;
+}
+
+.image-container {
+    position: relative;
+    width: 600px;
+    height: 167px;
+}
+
+.header_logo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.overlay-text {
+    position: absolute;
+    top: 50%;
+    left: 30px; 
+    transform: translateY(-50%); 
+    color: white; 
+    z-index: 2;
+}
+
+.header_title {
+    margin: 0 0 8px 0; 
+    font-size: 24px;
+}
+
+.header_subtitle {
+    margin: 0;
+    font-size: 16px;
+    font-weight: normal;
+}
+
+/* Item details section */
+#menu {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.menu-item{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    /* padding: 8px 12px; */
+}
+.menu-emoji{
+    font-size: 70px;
+    margin: 0;
+}
+.item-details{
+    display: flex;
+    flex-direction: column;
+    margin: 0px;
+    justify-content: center;
+    height: 70px;
+}
+
+
+.item-name {
+    margin: 5px;
+    line-height: 1.2;
+}
+
+.item-ingredients {
+    margin: 5px;
+    line-height: 1.2;
+}
+
+.item-price {
+    margin: 5px;
+    line-height: 1.2;
+}
+
+.menu-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 12px;
+    border-bottom: 1px solid #ddd;
+    width: 100%;
+}
+.menu-container:last-child {
+    border-bottom: none;
+}
+
+.add-btn {
+    font-size: 24px;
+    width: 50px;
+    height: 50px;
+    border: 2px solid #dedede;
+    background-color: transparent;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: all 0.2s ease;
+    color: #3C3C3C;
+}
+
+
+/* Order section */
+
+h4{
+    text-align: center;
+    margin: 20px 0;
+    font-size: 21px;
+}
+
+.order-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px;
+}
+.item-info {
+    display: flex;
+    align-items: center;
+    gap: 5px; 
+}
+.item-name {
+    margin: 0;
+    font-size: 18px;
+}
+
+.remove-btn {
+    background: none;
+    border: none;
+    color: #666;
+    font-size: 10px;
+    cursor: pointer;
+    padding: 0;
+}
+
+.item-price {
+    margin: 10px;
+}
+
+.item-price p {
+    margin: 0;
+    font-weight: 600;
+    font-size: 16px;
+}
+.order-summary {
+    border-top: 1.5px solid black;
+    margin-top: 20px;
+}
+
+.total-price {
+    font-size: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10px 0 0;
+}
+
+.complete-order-btn, .pay-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #16DB99;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.complete-order-btn:hover, .pay-btn:hover {
+    background-color: #14c589;
+}
+
+/* Modal section */
+
+
+.modal {
+    position: fixed;
+    right: 0;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+    height: 420px;
+    width: 350px;
+    border-radius: 5px;
+    color: whitesmoke;
+}
+.hidden {
+    display: none;
+}
+
+.modal-content {
+    background: white;
+    padding: 40px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+}
+
+.modal-title {
+    margin: 0 0 10px 0;
+    font-size: 21px;
+    color: #333;
+    font-family: Verdana, sans-serif;
+}
+
+.form-input {
+    margin-top: 15px; 
+    border: 1px solid #212529;
+    padding: 10px;
+    width: 100%;
+    border-radius: 3px;
+    font-size: 16px;
+
+}
+
+.pay-btn {
+    margin-top: 20px;
+}
+
+.thank-you-message {
+    text-align: center;
+    padding: 20px 10px;
+    background-color: #f0f8f0;
+    width: 100%;
+    margin-top: 40px;
+}
+
+.thank-you-message h2 {
+    color: #16DB99;
+    font-size: 24px;
+}
